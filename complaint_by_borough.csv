@@ -1,0 +1,139 @@
+complaint_type,BRONX,BROOKLYN,MANHATTAN,QUEENS,STATEN ISLAND,Unspecified
+APPLIANCE,33,18,14,5,1,0
+Abandoned Bike,0,4,5,3,0,0
+Abandoned Vehicle,40,72,12,109,23,0
+Air Quality,2,11,13,2,2,0
+Animal in a Park,1,8,11,2,0,0
+Animal-Abuse,17,23,7,10,1,0
+Asbestos,1,1,1,3,0,0
+BEST/Site Safety,0,0,1,0,0,0
+Bench,0,0,1,0,0,0
+Bike Rack,0,7,0,2,0,0
+Bike/Roller/Skate Chronic,1,0,1,2,0,0
+Blocked Driveway,171,421,27,505,25,0
+Boilers,9,2,8,1,1,0
+Bridge Condition,0,0,0,1,0,0
+Broken Parking Meter,1,0,4,0,0,0
+Building Drinking Water Tank,0,1,0,0,0,0
+Building/Use,7,21,3,43,13,0
+Bus Stop Shelter Complaint,0,1,0,1,0,0
+Cannabis Retailer,0,5,1,1,4,0
+Commercial Disposal Complaint,0,4,1,2,0,0
+Construction Lead Dust,7,2,0,0,0,0
+Consumer Complaint,12,16,15,16,1,0
+Cranes and Derricks,0,0,1,0,0,0
+Curb Condition,2,4,3,16,2,0
+DOOR/WINDOW,52,39,39,25,3,0
+Damaged Tree,28,60,9,137,24,0
+Day Care,0,0,1,2,0,0
+Dead Animal,5,30,6,30,11,0
+Dead/Dying Tree,3,8,1,32,5,0
+Derelict Vehicles,7,5,2,17,1,1
+Dirty Condition,30,70,66,58,14,0
+Drinking,2,5,4,15,3,0
+Drinking Water,1,0,1,0,0,0
+Drug Activity,15,5,2,12,0,0
+Dumpster Complaint,1,1,3,0,1,0
+E-Scooter,1,0,0,1,0,0
+ELECTRIC,37,23,19,14,2,0
+ELEVATOR,6,1,1,0,0,0
+Electrical,1,1,1,1,1,0
+Elevator,28,15,15,4,0,0
+Emergency Response Team (ERT),0,3,11,3,1,0
+Encampment,11,25,186,12,1,0
+FLOORING/STAIRS,27,16,21,7,2,0
+Ferry Inquiry,0,0,0,0,0,3
+Food Establishment,6,15,27,14,4,0
+Food Poisoning,1,1,5,4,0,0
+For Hire Vehicle Complaint,7,22,150,14,0,1
+For Hire Vehicle Report,0,0,2,0,0,1
+Found Property,0,0,1,0,0,0
+GENERAL,33,18,41,19,3,0
+General Construction/Plumbing,15,35,24,38,12,0
+Graffiti,5,16,1,24,0,1
+Green Taxi Complaint,0,2,0,0,0,0
+HEAT/HOT WATER,922,709,595,334,13,0
+Harboring Bees/Wasps,0,1,0,0,0,0
+Hazardous Materials,0,0,1,1,0,0
+Highway Condition,2,0,1,4,3,0
+Highway Sign - Damaged,0,0,1,0,0,0
+Homeless Person Assistance,13,33,114,29,5,0
+Illegal Animal Kept as Pet,1,1,0,0,0,0
+Illegal Animal Sold,0,1,0,1,0,0
+Illegal Dumping,18,39,28,49,2,0
+Illegal Fireworks,1,2,0,4,0,0
+Illegal Parking,495,1278,403,1150,99,1
+Illegal Posting,0,11,5,3,25,0
+Illegal Tree Damage,3,13,7,8,5,0
+Indoor Air Quality,8,15,4,4,2,0
+Indoor Sewage,0,0,0,1,0,0
+Industrial Waste,0,2,0,1,0,0
+Investigations and Discipline (IAD),0,1,0,0,1,0
+Lead,2,41,21,19,1,0
+Litter Basket Complaint,1,3,4,1,1,0
+Litter Basket Request,0,4,8,2,0,0
+Lost Property,1,1,53,8,0,0
+Lot Condition,0,0,1,0,0,0
+Maintenance or Facility,9,40,43,20,8,0
+Missed Collection,29,76,36,51,21,0
+Mobile Food Vendor,0,0,4,5,0,0
+Mold,0,2,1,1,0,0
+New Tree Request,0,0,0,3,0,0
+Noise,25,101,141,58,10,0
+Noise - Commercial,73,284,269,159,16,0
+Noise - Helicopter,0,5,90,3,1,0
+Noise - House of Worship,0,3,2,3,1,0
+Noise - Park,4,18,24,33,0,0
+Noise - Residential,714,1236,760,684,134,0
+Noise - Street/Sidewalk,181,279,456,386,31,0
+Noise - Vehicle,28,79,89,97,5,0
+Non-Emergency Police Matter,11,34,25,34,6,0
+Non-Residential Heat,2,1,2,1,0,0
+OUTSIDE BUILDING,0,0,1,0,0,0
+Obstruction,1,21,6,18,2,0
+Outdoor Dining,1,2,2,1,0,0
+Overgrown Tree/Branches,8,16,1,29,8,0
+PAINT/PLASTER,59,41,43,24,1,0
+PLUMBING,61,52,47,30,6,0
+Panhandling,16,15,20,5,2,0
+Pet Sale,0,0,1,0,0,0
+Plant,0,1,1,0,0,0
+Plumbing,1,3,1,1,0,0
+Posting Advertisement,0,1,0,0,0,0
+Real Time Enforcement,4,7,4,0,0,0
+Residential Disposal Complaint,4,18,8,20,3,0
+Rodent,10,13,14,10,0,0
+Root/Sewer/Sidewalk Condition,2,13,1,14,2,0
+SAFETY,12,22,8,6,1,0
+Sanitation Worker or Vehicle Complaint,0,4,2,7,1,0
+Scaffold Safety,0,0,1,0,0,0
+School Maintenance,0,0,0,1,0,0
+Sewer,5,50,17,85,19,0
+Sidewalk Condition,11,24,14,28,2,0
+Smoking or Vaping,6,17,7,4,0,0
+Special Projects Inspection Team (SPIT),2,6,4,2,0,0
+Street Condition,16,44,43,66,18,0
+Street Light Condition,17,32,11,35,14,1
+Street Sign - Damaged,5,6,2,9,0,0
+Street Sign - Dangling,4,4,2,5,2,0
+Street Sign - Missing,1,2,0,5,2,0
+Street Sweeping Complaint,0,1,0,3,0,0
+Tattooing,0,0,1,0,0,0
+Taxi Complaint,0,1,56,25,0,3
+Taxi Compliment,0,0,1,0,0,1
+Taxi Report,0,1,3,0,0,0
+Traffic,2,6,18,7,6,0
+Traffic Signal Condition,18,45,21,38,9,1
+UNSANITARY CONDITION,102,121,89,73,10,0
+Unleashed Dog,0,4,1,5,0,0
+Unsanitary Animal Pvt Property,5,5,1,2,1,0
+Unsanitary Pigeon Condition,0,1,3,0,0,0
+Uprooted Stump,0,0,0,2,0,0
+Urinating in Public,0,3,2,3,0,0
+Vendor Enforcement,8,14,72,10,1,0
+Violation of Park Rules,4,2,2,3,0,0
+WATER LEAK,32,40,35,29,7,0
+Water Conservation,0,0,3,5,0,0
+Water Quality,0,3,2,0,0,0
+Water System,8,33,60,71,34,0
+Wood Pile Remaining,1,1,0,10,2,0
